@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rashi Saini — Brand Manager</title>
+<meta name="description" content="Rashi Saini — Brand Manager. Crafting brand campaigns that move audiences and algorithms alike." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 1. Loader -->
+<div id="loader">
+  <div class="loader-brand">RS</div>
+  <div id="loader-bar-track"><div id="loader-bar"></div></div>
+  <div id="loader-percent">0%</div>
+</div>
+
+<!-- 2. Fixed header -->
+<header class="site-header">
+  <nav>
+    <a class="logo" href="#hero">RS</a>
+    <div class="nav-links">
+      <a href="#brands">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#connect">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<!-- 3. Hero -->
+<section class="hero-standalone" id="hero">
+  <span class="section-label hero-label">Brand Strategy &amp; Campaigns</span>
+  <h1 class="hero-heading">
+    <span class="word"><span class="char">R</span><span class="char">A</span><span class="char">S</span><span class="char">H</span><span class="char">I</span></span>
+    <span class="word"><span class="char">S</span><span class="char">A</span><span class="char">I</span><span class="char">N</span><span class="char">I</span></span>
+  </h1>
+  <p class="hero-tagline">Brand <span id="role-word">Manager</span></p>
+  <p class="hero-subtag">Crafting campaigns that move audiences — and algorithms — alike.</p>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <svg width="14" height="22" viewBox="0 0 14 22" fill="none"><path d="M7 1V21M7 21L1 15M7 21L13 15" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+</section>
+
+<!-- 4. Canvas -->
+<div class="canvas-wrap" id="canvas-wrap">
+  <canvas id="canvas"></canvas>
+</div>
+
+<!-- 5. Edge vignette (lets the cream page bleed softly over the photo edges for legibility) -->
+<div id="edge-vignette"></div>
+
+<!-- 5b. Dark overlay -->
+<div id="dark-overlay"></div>
+<div id="brands-overlay"></div>
+
+<!-- 6. Marquee -->
+<div class="marquee-wrap" id="marquee-1" data-scroll-speed="-22">
+  <span class="section-label marquee-label">002 / Focus</span>
+  <div class="marquee-track">
+    <span class="marquee-text">CAMPAIGNS&nbsp;·&nbsp;ALGORITHMS&nbsp;·&nbsp;AUDIENCES&nbsp;·&nbsp;CAMPAIGNS&nbsp;·&nbsp;ALGORITHMS&nbsp;·&nbsp;AUDIENCES&nbsp;·&nbsp;</span>
+    <span class="marquee-text">CAMPAIGNS&nbsp;·&nbsp;ALGORITHMS&nbsp;·&nbsp;AUDIENCES&nbsp;·&nbsp;CAMPAIGNS&nbsp;·&nbsp;ALGORITHMS&nbsp;·&nbsp;AUDIENCES&nbsp;·&nbsp;</span>
+  </div>
+</div>
+
+<!-- 7. Scroll container -->
+<div id="scroll-container">
+
+  <!-- 01 Intro -->
+  <section class="scroll-section section-content align-left" data-enter="2" data-leave="16" data-animation="fade-up">
+    <div class="section-inner">
+      <span class="section-label">001 / Hello</span>
+      <h2 class="section-heading">I craft brands that move.</h2>
+      <p class="section-body">Hi! I'm Rashi Saini, and I'm a Brand Manager. I focus on crafting engaging brand campaigns for social media platforms and PR events.</p>
+      <p class="section-body">I'm laser-focused on advertisement campaign engagement and brand awareness — I help clients <em>quickly</em> create next-level marketing and branding strategies that both audiences and algorithms love.</p>
+    </div>
+  </section>
+
+  <!-- 02 Marquee section spacer (visual content lives in fixed .marquee-wrap above) -->
+  <section class="scroll-section section-spacer" data-enter="12" data-leave="26" aria-hidden="true"></section>
+
+  <!-- 03 Stats -->
+  <section class="scroll-section section-stats" data-enter="22" data-leave="36" data-animation="stagger-up">
+    <div class="section-inner">
+      <span class="section-label">003 / Impact</span>
+      <h2 class="section-heading">Numbers, not noise.</h2>
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-number" data-value="50" data-decimals="0">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Brand campaigns</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="10" data-decimals="0">0</span><span class="stat-suffix">M+</span>
+          <span class="stat-label">Collective traction</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="7" data-decimals="0">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Years of experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 Experience -->
+  <section class="scroll-section section-content align-right" data-enter="32" data-leave="46" data-animation="slide-left">
+    <div class="section-inner">
+      <span class="section-label">004 / Experience</span>
+      <h2 class="section-heading">Seven years in the room where it happens.</h2>
+      <p class="section-body">With over 7 years of experience in branding and marketing, I've been rigorously involved in advertisement production, brand campaigns, and marketing strategizing — <strong>Advertisement Films</strong> included.</p>
+    </div>
+  </section>
+
+  <!-- 05 Areas of work -->
+  <section class="scroll-section section-content section-split" data-enter="42" data-leave="56" data-animation="scale-up">
+    <div class="section-inner">
+      <span class="section-label">005 / Terrain</span>
+      <h2 class="section-heading">Where I've worked</h2>
+      <ul class="area-list">
+        <li>ATL &amp; BTL Ads</li>
+        <li>Social Media Campaigns — Instagram, Meta, YouTube</li>
+        <li>Paid Marketing Campaigns</li>
+        <li>Beauty &amp; Cosmetic Brands</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 06 Brands (pinned) -->
+  <section class="scroll-section section-brands-pin" id="brands" data-enter="52" data-leave="72" data-animation="rotate-in" data-pin="true">
+    <div class="section-inner">
+      <span class="section-label">006 / Brands</span>
+      <h2 class="section-heading">Trusted by names you already know.</h2>
+      <div class="brand-reveal">
+        <span class="brand-word">Dior</span>
+        <span class="brand-word">Gossard</span>
+        <span class="brand-word">Microsoft</span>
+        <span class="brand-word">Floret</span>
+        <span class="brand-word">Times of India</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 Clients grid -->
+  <section class="scroll-section section-content section-centered section-clients" data-enter="74" data-leave="84" data-animation="clip-reveal">
+    <div class="section-inner">
+      <span class="section-label">007 / Worked With</span>
+      <div class="client-grid">
+        <span>Dior</span>
+        <span>Gossard</span>
+        <span>Microsoft</span>
+        <span>Floret</span>
+        <span>Times of India</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 Contact callout -->
+  <section class="scroll-section section-content align-left" data-enter="86" data-leave="94" data-animation="slide-right" id="experience">
+    <div class="section-inner">
+      <span class="section-label">008 / Let's Talk</span>
+      <h2 class="section-heading">Want to work together?</h2>
+      <p class="section-body">Send me an email, or DM me on LinkedIn — let's build something that moves.</p>
+    </div>
+  </section>
+
+  <!-- CTA, persists -->
+  <section class="scroll-section section-cta section-centered" id="connect" data-enter="93" data-leave="100" data-animation="fade-up" data-persist="true">
+    <div class="section-inner">
+      <span class="section-label">009 / Connect</span>
+      <h2 class="section-heading">Say hello.</h2>
+      <a class="cta-button" href="mailto:rashisaini.saini@gmail.com">rashisaini.saini@gmail.com</a>
+      <a class="cta-secondary" href="https://www.linkedin.com/in/rashisaini" target="_blank" rel="noopener">DM me on LinkedIn — @rashisaini</a>
+    </div>
+  </section>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
